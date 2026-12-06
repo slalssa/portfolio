@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Валерий Стриканов — учебное портфолио</title>
+  <meta name="description" content="Сайт-портфолио студента ГУАП Валерия Стриканова: учебные работы, проект «Анализатор шахматных партий», контакты.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a class="logo" href="#home" aria-label="На главную">
+        <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true">
+          <rect x="1" y="1" width="38" height="38" rx="10" fill="#0054a6"/>
+          <path d="M12 27V13h5.6c3.4 0 5.4 1.7 5.4 4.4 0 2-1.1 3.4-2.9 4l4.1 5.6h-4.3l-3.4-5h-1.2v5H12Zm3.3-7.6h2.1c1.4 0 2.2-.7 2.2-1.8s-.8-1.8-2.2-1.8h-2.1v3.6Z" fill="#fff"/>
+        </svg>
+        <span class="logo__text">Валерий Стриканов</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a class="nav__link" href="#home">Главная</a>
+        <a class="nav__link" href="#about">Обо мне</a>
+        <a class="nav__link" href="#portfolio">Портфолио</a>
+        <a class="nav__link" href="#contacts">Контакты</a>
+      </nav>
+
+      <button class="burger" id="burger" type="button"
+              aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== Главная ===================== -->
+    <section class="hero" id="home">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="hero__label">Студент ГУАП · Институт № 1 · 1 курс</p>
+          <h1 class="hero__title">Валерий Стриканов</h1>
+          <p class="hero__lead">
+            Учусь на первом курсе ГУАП, группа 1636. Это мой сайт-портфолио:
+            здесь учебные работы, оформленные по ГОСТ, и проект, который я сейчас
+            доделываю, — анализатор шахматных партий.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#portfolio">Смотреть работы</a>
+            <a class="btn btn--ghost" href="#contacts">Связаться</a>
+          </div>
+          <ul class="hero__facts">
+            <li><strong>1 курс</strong>Институт № 1</li>
+            <li><strong>1636</strong>номер группы</li>
+            <li><strong>1</strong>проект в работе</li>
+          </ul>
+        </div>
+
+        <div class="hero__card">
+          <img class="hero__photo" src="assets/photo.jpg" alt="Фотография Валерия Стриканова" width="720" height="960">
+          <p class="hero__card-title">Валерий Стриканов</p>
+          <p class="hero__card-text">1 курс · группа 1636 · Институт № 1 ГУАП</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Обо мне ===================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <p class="section__label">01 — Обо мне</p>
+        <h2 class="section__title">Учусь и собираю портфолио</h2>
+
+        <div class="about">
+          <div class="about__text">
+            <p>
+              Я студент первого курса Института № 1 ГУАП, группа 1636. Основные
+              учебные работы первого семестра — обработка табличных данных
+              в электронных таблицах и оформление отчётов по требованиям
+              ГОСТ 7.32-2017 и ГОСТ 2.105-2019.
+            </p>
+            <p>
+              Этот сайт — практическая работа по веб-разработке. Он свёрстан
+              вручную: семантическая разметка, стили на CSS, адаптивность под
+              телефон и десктоп, навигация с плавной прокруткой, галерея работ
+              и форма обратной связи с проверкой полей.
+            </p>
+            <p>
+              Параллельно я делаю свой первый самостоятельный проект — анализатор
+              шахматных партий. Он ещё не закончен, поэтому в портфолио отмечен
+              как «в разработке»: лучше показать честно, чем добавлять то, чего
+              пока нет.
+            </p>
+          </div>
+
+          <aside class="about__side">
+            <h3 class="about__subtitle">Инструменты в проекте</h3>
+            <ul class="tags">
+              <li>HTML5</li><li>CSS3</li><li>JavaScript</li>
+              <li>CSS Grid</li><li>Flexbox</li><li>Адаптивная вёрстка</li>
+            </ul>
+
+            <h3 class="about__subtitle">Образование</h3>
+            <ul class="facts">
+              <li><span>ГУАП</span>Институт № 1, 1 курс</li>
+              <li><span>Группа</span>1636</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Портфолио ===================== -->
+    <section class="section section--muted" id="portfolio">
+      <div class="container">
+        <p class="section__label">02 — Портфолио</p>
+        <h2 class="section__title">Работы и учебные проекты</h2>
+
+        <div class="gallery">
+          <figure class="card">
+            <img class="card__img" src="assets/work-1.jpg" alt="Интерфейс приложения ChessLab: доска и панель анализа Stockfish" loading="lazy" width="600" height="400">
+            <figcaption class="card__body">
+              <h3 class="card__title">ChessLab — анализатор партий</h3>
+              <p class="card__text">Мой проект на Electron и JavaScript: разбор партий движком Stockfish, классификация ходов, импорт PGN, тренировка дебютов.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="card">
+            <img class="card__img" src="assets/work-2.jpg" alt="Фрагмент лабораторной работы в табличном процессоре" loading="lazy" width="600" height="400">
+            <figcaption class="card__body">
+              <h3 class="card__title">Обработка табличных данных</h3>
+              <p class="card__text">Лабораторная работа: расчёт возраста и средних оценок, диаграммы и гистограммы.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="card">
+            <img class="card__img" src="assets/work-3.jpg" alt="Страница отчёта, оформленного по ГОСТ" loading="lazy" width="600" height="400">
+            <figcaption class="card__body">
+              <h3 class="card__title">Отчёт по ГОСТ</h3>
+              <p class="card__text">Отчёт по лабораторной работе: стили, автосодержание, подписи к рисункам и таблицам.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="card">
+            <img class="card__img" src="assets/work-4.jpg" alt="Скриншот главной страницы этого сайта" loading="lazy" width="600" height="400">
+            <figcaption class="card__body">
+              <h3 class="card__title">Этот сайт</h3>
+              <p class="card__text">Сайт-портфолио: HTML5, CSS3, JavaScript, адаптивная вёрстка и форма с валидацией.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Контакты ===================== -->
+    <section class="section" id="contacts">
+      <div class="container">
+        <p class="section__label">03 — Контакты</p>
+        <h2 class="section__title">Напишите мне</h2>
+
+        <div class="contacts">
+          <form class="form" id="contact-form" novalidate>
+            <div class="field">
+              <label class="field__label" for="name">Имя</label>
+              <input class="field__input" id="name" name="name" type="text"
+                     placeholder="Как к вам обращаться" autocomplete="name" required>
+              <p class="field__error" id="name-error" role="alert"></p>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="email">Email</label>
+              <input class="field__input" id="email" name="email" type="email"
+                     placeholder="you@example.com" autocomplete="email" required>
+              <p class="field__error" id="email-error" role="alert"></p>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="message">Сообщение</label>
+              <textarea class="field__input field__input--area" id="message" name="message"
+                        rows="5" placeholder="Расскажите о задаче" required></textarea>
+              <p class="field__error" id="message-error" role="alert"></p>
+            </div>
+
+            <button class="btn btn--primary btn--wide" type="submit">Отправить</button>
+            <p class="form__status" id="form-status" role="status"></p>
+          </form>
+
+          <aside class="contacts__side">
+            <h3 class="contacts__subtitle">Прямые контакты</h3>
+            <ul class="contact-list">
+              <li>
+                <span class="contact-list__label">Телефон</span>
+                <a href="tel:+79042073356">+7 (904) 207-33-56</a>
+              </li>
+              <li>
+                <span class="contact-list__label">Почта</span>
+                <a href="mailto:slal90280@gmail.com">slal90280@gmail.com</a>
+              </li>
+              <li>
+                <span class="contact-list__label">Телеграм</span>
+                <a href="https://t.me/slalssa" target="_blank" rel="noopener">@slalssa</a>
+              </li>
+            </ul>
+
+            <div class="qr">
+              <img class="qr__img" src="assets/qr.png" alt="QR-код для перехода на сайт" width="140" height="140" loading="lazy">
+              <p class="qr__text">Наведите камеру телефона, чтобы открыть сайт</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== Подвал ===================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__copy">
+        <p>© <span id="year">2026</span> Валерий Стриканов. Все права защищены.</p>
+        <p class="footer__note">Сайт свёрстан вручную: HTML5, CSS3, JavaScript.</p>
+      </div>
+
+      <ul class="socials" aria-label="Социальные сети">
+        <li>
+          <a class="socials__link" href="https://t.me/slalssa" aria-label="Telegram" rel="noopener" target="_blank">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.3 18.6 20c-.2 1.1-.9 1.4-1.8.9l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-4.9L17.9 6c.4-.3-.1-.5-.6-.2L6.3 13l-4.7-1.5c-1-.3-1-1 .2-1.5L20.4 2.8c.9-.3 1.6.2 1.5 1.5Z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="socials__link" href="https://vk.ru/ogfdlkczrjfpes" aria-label="ВКонтакте" rel="noopener" target="_blank">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.8 17.3c-5.6 0-8.9-3.9-9-10.3h2.8c.1 4.7 2.2 6.7 3.8 7.1V7h2.7v4.1c1.6-.2 3.2-2 3.7-4.1h2.7c-.4 2.6-2.2 4.4-3.5 5.2 1.3.6 3.4 2.2 4.2 5.1h-3c-.6-1.9-2.1-3.4-4.1-3.6v3.6h-.3Z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="socials__link" href="mailto:slal90280@gmail.com" aria-label="Электронная почта">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm9 7.2L4.4 7H19.6L12 12.2Z"/></svg>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
